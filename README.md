@@ -15,21 +15,28 @@
 
 <div align="center">
   <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Neideav&label=PROFILE+VISITS&color=d94e43&style=flat-square" alt="Profile Visits" />
+    <img src="https://komarev.com/ghpvc/?username=Neideav&label=PROFILE+VISITS&color=d94e43&style=flat-square" alt="Profile Visits" />
   </p>
 </div>
 
-<br>
+<div align="center">
+  <p align="center">
+    <samp>
+      <sub>✦ currently building <b>Vallonation</b> • fueled by coffee & late-night commits ✦</sub>
+    </samp>
+  </p>
+</div>
 
 <div align="center">
-  <img src="https://imgur.com/zeuHIk9.gif" width="200">
-</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/☕_Stay_Chill_•_Founder_of_Vallonation-16181d?labelColor=d94e43" />
+  <img src="https://imgur.com/zeuHIk9.gif" width="190" alt="Chill Cat" />
 </div>
 
-<div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=900&size=21&center=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+Dev+%7C+Cyber+Security+%7C+Cloud+Computing+%7C+AI;Full-Stack+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
+<div align="center">
+  <img src="https://img.shields.io/badge/☕_Stay_Chill_•_Founder_of_Vallonation-16181d?labelColor=d94e43" alt="Founder of Vallonation" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=520&height=35&size=19&center=true&vCenter=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+Dev+%7C+Cyber+Security+%7C+Cloud+%7C+AI;Full-Stack+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
 </div>
 
 <br>
