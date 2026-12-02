@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://pin.it/6lr2MaILa" width="100%" alt="Banner" />
+  <img src="https://i.pinimg.com/736x/1d/e1/22/1de122ca34ab2378626481ac7622492f.jpg" width="100%" alt="Banner" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=d94e43"/>
