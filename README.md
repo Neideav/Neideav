@@ -1,217 +1,110 @@
-## Hi Y'all
-# 💫 About Me:
-<br>Founder of Vallonation<br><br>Code. Learn. Build. Repeat.<br><br>Mobile Dev | Cyber Security | Cloud Computing | AI | Full-Stack Developer<br><br>Creating useful and innovative digital solutions.<br>Open to new challenges and projects.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=d94e43"/>
 
+<div align="center">
+  <samp>
+    <b>
+      フルスタック開発者 • サイバーセキュリティ
+      <br>
+      Hi Y'all, I'm Nauval!
+    </b>
+  </samp>
+</div>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/valldodl.e) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nvaldymaulana) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/neideav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nvaldymaulana@gmail.com) 
+<div align="center">
+  <p align="center">
+    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FNeideav&s=21&c=f3c683&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
+  </p>
+</div>
 
-# 💻 Tech Stack:
-<h3>💻 Programming Languages</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="c" />
-      <br>C
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="cpp" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="java" />
-      <br>Java
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="javascript" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="typescript" />
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="python" />
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="kotlin" />
-      <br>Kotlin
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="php" />
-      <br>PHP
-    </td>
-  </tr>
-</table>
+<br>
 
-<h3>🎨 Frontend Development</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="html" />
-      <br>HTML5
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="vue" />
-      <br>Vue.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="vite" />
-      <br>Vite
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" />
-      <br>Tailwind CSS
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=alpinejs" width="48" height="48" alt="alpinejs" />
-      <br>Alpine.js
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://imgur.com/zeuHIk9.gif" width="200">
+</div>
+<div align="center">
+  <img src="https://img.shields.io/badge/☕_Stay_Chill_•_Founder_of_Vallonation-16181d?labelColor=d94e43" />
+</div>
 
-<h3>⚙️ Backend Development</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="nodejs" />
-      <br>Node.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="laravel" />
-      <br>Laravel
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="fastapi" />
-      <br>FastAPI
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt="dotnet" />
-      <br>.NET
-    </td>
-  </tr>
-</table>
+<div align="center" width="100%">
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=900&size=21&center=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+Dev+%7C+Cyber+Security+%7C+Cloud+Computing+%7C+AI;Full-Stack+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
+</div>
 
-<h3>🗄️ Databases</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="mysql" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="postgres" />
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="sqlite" />
-      <br>SQLite
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mariadb" width="48" height="48" alt="mariadb" />
-      <br>MariaDB
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="redis" />
-      <br>Redis
-    </td>
-  </tr>
-</table>
+<br>
 
-<h3>☁️ Cloud & Hosting</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="aws" />
-      <br>AWS
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="azure" />
-      <br>Azure
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=cloudflare" width="48" height="48" alt="cloudflare" />
-      <br>Cloudflare
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="vercel" />
-      <br>Vercel
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=netlify" width="48" height="48" alt="netlify" />
-      <br>Netlify
-    </td>
-  </tr>
-</table>
+<details align="center">
+  <summary>
+    <samp>
+      <b>More Info</b>
+    </samp>
+  </summary>
+  <br>
 
-<h3>🌐 Web Servers</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=apache" width="48" height="48" alt="apache" />
-      <br>Apache
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" alt="nginx" />
-      <br>Nginx
-    </td>
-  </tr>
-</table>
+  <div align="center">
 
-<h3>🛠️ Tools & Platforms</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="github" />
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="gitlab" />
-      <br>GitLab
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=wordpress" width="48" height="48" alt="wordpress" />
-      <br>WordPress
-    </td>
-  </tr>
-</table>
+  | ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Neideav&theme=gruvbox) | ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Neideav&theme=gruvbox) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Neideav&theme=gruvbox&utcOffset=8) |
+  | :-: | :-: | :-: |
 
-<h3>🎨 Design & Creative</h3>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="figma" />
-      <br>Figma
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" alt="blender" />
-      <br>Blender
-    </td>
-  </tr>
-</table>
+  | ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Neideav&theme=gruvbox) | [![GitHub Streak](https://streak-stats.demolab.com/?user=Neideav&theme=gruvbox)](https://git.io/streak-stats) |
+  | :-: | :-: |
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Neideav&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Neideav&theme=vision-friendly-dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Neideav&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+  </div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Neideav&limit=5&theme=dark&combine_all_yearly_contributions=true)
+  <br>
 
----
-[![](https://komarev.com/ghpvc/?username=Neideav&icon=1&color=4)](https://visitcount.itsvg.in)
+  <div align="center">
+    <samp><b>💻 Tech Stack</b></samp>
+    <br><br>
+    <!-- Languages -->
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,python,kotlin,php&theme=dark" />
+    <br>
+    <!-- Frontend & Backend -->
+    <img src="https://skillicons.dev/icons?i=html,vue,vite,tailwind,bootstrap,alpinejs,nodejs,laravel,fastapi,dotnet&theme=dark" />
+    <br>
+    <!-- Databases, Cloud & Hosting -->
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,azure,cloudflare,vercel,netlify&theme=dark" />
+    <br>
+    <!-- Web Servers, Tools & Design -->
+    <img src="https://skillicons.dev/icons?i=nginx,git,github,gitlab,wordpress,figma,blender&theme=dark" />
+  </div>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/neideav) 
+  <br>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  ##
+
+  <br>
+
+  <div align="center">
+    <a href="https://instagram.com/valldodl.e">
+      <img src="https://img.shields.io/badge/Instagram-16181d?style=for-the-badge&logo=instagram&logoColor=f3c683" alt="Instagram" />
+    </a>
+    <a href="https://linkedin.com/in/nvaldymaulana">
+      <img src="https://img.shields.io/badge/LinkedIn-16181d?style=for-the-badge&logo=linkedin&logoColor=5a6e8c" alt="LinkedIn" />
+    </a>
+    <a href="https://twitch.tv/neideav">
+      <img src="https://img.shields.io/badge/Twitch-16181d?style=for-the-badge&logo=twitch&logoColor=d94e43" alt="Twitch" />
+    </a>
+    <a href="mailto:nvaldymaulana@gmail.com">
+      <img src="https://img.shields.io/badge/Email-16181d?style=for-the-badge&logo=gmail&logoColor=f3c683" alt="Email" />
+    </a>
+    <a href="https://buymeacoffee.com/neideav">
+      <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-d94e43?style=for-the-badge&logo=buy-me-a-coffee&logoColor=f3c683" alt="Buy Me A Coffee" />
+    </a>
+  </div>
+
+  <div align="center">
+    <p align="center">
+      <samp>
+        ✦ <a href="https://github.com/Neideav">Vallonation</a> ⊹
+        <a href="https://buymeacoffee.com/neideav">Support My Work</a> ✦
+      </samp>
+    </p>
+  </div>
+
+  ##
+
+</details>
+
+<br>
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=d94e43&height=100&section=footer"/>
