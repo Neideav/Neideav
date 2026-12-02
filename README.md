@@ -3,7 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=d94e43&height=3&width=1000" width="100%" />
 </div>
 
-<hr>
 <div align="center">
   <samp>
     <b>
