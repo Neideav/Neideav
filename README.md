@@ -19,7 +19,7 @@
 <br>
 
 <div align="center">
-  <img src="https://media.tenor.com/t7_iTN0iYekAAAAd/sad-cat-crying-cat.gif" width="200">
+  <img src="https://imgur.com/zeuHIk9.gif" width="200">
 </div>
 <div align="center">
   <img src="https://img.shields.io/badge/☕_Stay_Chill_•_Founder_of_Vallonation-16181d?labelColor=d94e43" />
