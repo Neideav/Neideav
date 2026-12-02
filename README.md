@@ -20,24 +20,35 @@
 </div>
 
 <div align="center">
-  <p align="center">
-    <samp>
-      <sub>✦ currently building <b>Vallonation</b> • fueled by coffee & late-night commits ✦</sub>
-    </samp>
-  </p>
-</div>
-
-<div align="center">
-  <img src="https://imgur.com/zeuHIk9.gif" width="190" alt="Chill Cat" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/☕_Stay_Chill_•_Founder_of_Vallonation-16181d?labelColor=d94e43" alt="Founder of Vallonation" />
-</div>
-
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=520&height=35&size=19&center=true&vCenter=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+Dev+%7C+Cyber+Security+%7C+Cloud+%7C+AI;Full-Stack+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
 </div>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="240">
+      <img src="https://imgur.com/zeuHIk9.gif" width="180" alt="Chill Cat" />
+      <br><br>
+      <img src="https://img.shields.io/badge/☕_Stay_Chill-16181d?labelColor=d94e43" alt="Stay Chill" />
+    </td>
+    <td align="left" width="520">
+      <samp>
+        <b>// Know About Me</b>
+        <br><br>
+        Hey there! I'm <b>Nauval</b>, Founder of <b>Vallonation</b>.
+        <br><br>
+        • 💻 <b>Focus:</b> Full-Stack, Mobile Dev, Cyber Security, Cloud & AI
+        <br>
+        • 🚀 <b>Mission:</b> Creating useful & innovative digital solutions
+        <br>
+        • ☕ <b>Vibe:</b> Sipping coffee while shipping clean code
+        <br>
+        • 🤝 <b>Status:</b> Open to new challenges & collaborations
+      </samp>
+    </td>
+  </tr>
+</table>
 
 <br>
 
