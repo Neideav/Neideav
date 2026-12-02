@@ -105,6 +105,15 @@
 </details>
 
 <br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neideav/Neideav/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Neideav/Neideav/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Neideav/Neideav/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=d94e43&height=100&section=footer"/>
