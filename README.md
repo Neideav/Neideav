@@ -12,7 +12,7 @@
 
 <div align="center">
   <p align="center">
-    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FNeideav&s=21&c=f3c683&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
+  <img src="https://komarev.com/ghpvc/?username=Neideav&label=PROFILE+VISITS&color=d94e43&style=flat-square" alt="Profile Visits" />
   </p>
 </div>
 
