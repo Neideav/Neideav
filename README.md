@@ -38,14 +38,9 @@
         <br><br>
         Hey there! I'm <b>Nauval</b>, Founder of <b>Vallonation</b>.
         <br><br>
-        • 💻 <b>Focus:</b> Full-Stack, Mobile Dev, Cyber Security, Cloud & AI
+        JUST A STUDENT COMPUTER AND NETWORK ENGINEERING
         <br>
-        • 🚀 <b>Mission:</b> Creating useful & innovative digital solutions
-        <br>
-        • ☕ <b>Vibe:</b> Sipping coffee while shipping clean code
-        <br>
-        • 🤝 <b>Status:</b> Open to new challenges & collaborations
-      </samp>
+      </ samp>
     </td>
   </tr>
 </table>
