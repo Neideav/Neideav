@@ -1,5 +1,6 @@
 <div align="center">
   <img src="https://i.pinimg.com/1200x/d0/39/e3/d039e331322e49c9664b4185da2de1ac.jpg" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=d94e43&height=3&width=1000" width="100%" />
 </div>
 
 <hr>
