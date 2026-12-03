@@ -4,13 +4,11 @@
 </div>
 
 <div align="center">
-  <samp>
-    <b>
-      フルスタック開発者 • サイバーセキュリティ
-      <br>
-      Hi Y'all, I'm Nauval!
-    </b>
-  </samp>
+  <samp><sub>フルスタック開発者 • サイバーセキュリティ</sub></samp>
+  <h1>
+    👋 Hi Y'all, I'm Nauval 
+    <img src="https://media.tenor.com/2roX3uxz_68AAAAM/cat-space.gif" width="55" alt="Bongo Cat" />
+  </h1>
 </div>
 
 <br>
