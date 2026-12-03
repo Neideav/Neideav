@@ -23,6 +23,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=520&height=35&size=19&center=true&vCenter=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+Dev+%7C+Cyber+Security+%7C+Cloud+%7C+AI;Full-Stack+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
 </div>
 
+<div align="center">
+  <p align="center">
+    <img src="https://i.pinimg.com/1200x/d0/39/e3/d039e331322e49c9664b4185da2de1ac.jpg" width="100%" alt="Banner" />
+  </p>
+</div>
 <br>
 
 <table align="center">
