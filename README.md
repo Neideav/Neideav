@@ -25,7 +25,7 @@
 
 <div align="center">
   <p align="center">
-    <img src="https://i.pinimg.com/1200x/d0/39/e3/d039e331322e49c9664b4185da2de1ac.jpg" width="100%" alt="Banner" />
+    <img src="https://i.pinimg.com/originals/f0/f0/d9/f0f0d932d6e39c7af5aa305cbd8da735.gif" width="100%" alt="Banner" />
   </p>
 </div>
 <br>
