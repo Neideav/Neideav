@@ -42,7 +42,7 @@
       <samp>
         <b>// Know About Me</b>
         <br><br>
-        Hey there! I'm <b>Nauval</b>, Student and i'am is <b>17 yo</b>.
+        Hey there! I'm <b>Nauval</b>, Student and i'm is <b>17 yo</b>.
         <br><br>
         JUST A STUDENT COMPUTER AND NETWORK ENGINEERING
         <br>
