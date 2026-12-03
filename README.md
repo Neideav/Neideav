@@ -13,11 +13,15 @@
   </samp>
 </div>
 
+<br>
+
 <div align="center">
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Neideav&label=PROFILE+VISITS&color=d94e43&style=flat-square" alt="Profile Visits" />
-  </p>
+  <samp><b>Current Profile Views</b></samp>
+  <br><br>
+  <img src="https://count.getloli.com/@Neideav?name=Neideav&theme=asoul&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Visits" />
 </div>
+
+<br>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f3c683&width=520&height=35&size=19&center=true&vCenter=true&lines=Code.+Learn.+Build.+Repeat.;Mobile+%7C+Cyber+Security+%7C+Cloud+%7C+AI;Backend+Developer;Sipping+coffee+while+shipping+code+%E2%98%95;Open+to+new+challenges+and+projects!" alt="Typing SVG"/>
@@ -42,11 +46,11 @@
       <samp>
         <b>// Know About Me</b>
         <br><br>
-        Hey there! I'm <b>Nauval</b>, Student and i'm is <b>17 yo</b>.
+        Hey there! I'm <b>Nauval</b>, Student and I'm <b>17 yo</b>.
         <br><br>
         JUST A STUDENT COMPUTER AND NETWORK ENGINEERING
         <br>
-      </ samp>
+      </samp>
     </td>
   </tr>
 </table>
